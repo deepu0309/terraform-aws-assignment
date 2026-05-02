@@ -2,3 +2,6 @@
 terraform.tfstate*
 *.pem
 node_modules/
+__pycache__/
+*.log
+.env
